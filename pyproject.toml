@@ -1,0 +1,16 @@
+[project]
+name = "snipebot"
+version = "0.1.0"
+description = "CLI-Snipebot für Vinted-Suche mit Verkaufsstatistiken"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+snipebot = "snipebot.cli:main"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
